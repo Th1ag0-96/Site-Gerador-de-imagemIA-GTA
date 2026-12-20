@@ -1,0 +1,143 @@
+/* 
+    * = TUDO
+*/
+
+* {
+    /* espaçamento */
+    margin: 0;
+    box-sizing: border-box;
+    font-family: "Bangers", system-ui;
+}
+
+html {
+    /* altura */
+    height: 100%;
+}
+
+body {
+    /* coloca uma imagem de fundo */
+  background-image: url("imagens/background2.jpg");
+  background-size: cover;
+  background-position: center;
+}
+
+.nome_personagem {
+    /* troca a cor do texto */
+    color: #ff3cac;
+    /* troca o tamanho do texto */
+    font-size: 360px;
+    position: absolute;
+    bottom: 500px;
+    /* alinhamento do texto */
+    text-align: center;
+    /* largura */
+    width: 100%;
+}
+
+.imagem_personagem {
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    right: 0;
+    margin: auto;
+    /* altura */
+    height: 700px;
+}
+
+.textos {
+    position: absolute;
+    bottom: 40px;
+    left: 40px;
+}
+
+.etiqueta {
+    font-size: 26px;
+    color: #ffd319;
+}
+
+h1 {
+    font-size: 70px;
+    color: #ffffff;
+}
+
+.texto_apoio {
+    font-size: 14px;
+    color: #ffffff;
+}
+
+.menu {
+    position: absolute;
+    bottom: 40px;
+
+    /*caixa agora é flexível */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    /*gap é o espaçamento entre os itens */
+    gap: 20px;
+}
+
+.imagensFundo {
+    position: absolute;
+    /* canto direito, 40px de distância da borda */
+    right: 40px;
+    /* e 40px de distância do topo */
+    top: 40px;
+
+    display: flex;
+    /* flex-direction: column = um embaixo do outro */
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fundo_botao {
+    width: 60px;
+    height: 60px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #ffffff;
+    cursor: pointer;
+}
+
+.avatar {
+    width: 60px;
+    height: 60px;
+    /* arrendodamento dos itens */
+    border-radius: 50%;
+    /* Como o objeto(imagem) se encaixa */
+    object-fit: cover;
+    object-position: top;
+    border: 2px solid #ffffff;
+}
+
+.voce {
+    /* troca a cor de fundo */
+    background-color: #ffd319;
+    /* espaçamento interno */
+    padding: 20px;
+    border-radius: 50%;
+}
+
+#nomeUsuario {
+    width: 160px;
+    padding: 12px 16px;
+    border-radius: 30px;
+    border: 2px solid #ffffff;
+    font-size: 18px;
+    text-align: center;
+}
+
+/* 
+    h1 - seletor
+    color - propriedade
+    red - valor da propriedade
+    SEMPRE - TERMINAR com ;
+    SEMPRE - Colocar : entre propriedade e valor
+
+    bottom = baixo
+    top = cima
+    left = esquerda
+    right = direita
+*/

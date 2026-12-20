@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<!--VERSÃO DO HTML (HTML5) -->
+
+<!-- DENTRO DA TAG HTML FICA TODO O MEU SISTEMA WEB(SITE) -->
+<html lang="pt-br">
+
+<!-- Cabeça(head) Configurações GERAIS do site -->
+<head>
+
+<!-- Padrão Caracteres -->
+	<meta charset="utf-8"> 
+
+ 	<!-- COMPATIVEL COM CELULARES E COMPUTADORES -->
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+ 	<!-- LINK DO ARQUIVO CSS -->
+ 	<link rel="stylesheet" href="style.css">
+ 	<!-- LINKs DA FONTE DO GOOGLE -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Bangers&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap"
+        rel="stylesheet">
+	
+<!--TITULO DO SITE -->
+	<title>Site</title>
+</head>
+
+<!--Dentro do body está tudo que eu enxergo no site -->
+<body>
+	
+	<p class="nome_personagem">Lucia</p>
+	<img class="imagem_personagem" src="imagens/lucia.png">
+	<!--src vem de "source" ou seja o caminho onde esta arquivo de imagem -->
+
+	<div class="textos">
+	
+		<p class="etiqueta">Selecione seu personagem</p>
+		<h1>Não é só<br>um Jogo</h1>
+    	<p class="texto_apoio">Escolha uma lenda de Dev City. Ou tire uma selfie e vire uma.</p>
+
+	</div>
+
+<!--onclick - o que deve acontecer quando clico -->
+	<div class="menu">
+		<img onclick="escolherPersonagem('Lucia', 'imagens/lucia.png', '#ff3cac')" class="avatar" src="imagens/lucia.png">
+		<img onclick="escolherPersonagem('Jason', 'imagens/jason.png', '#00b2c9')" class="avatar" src="imagens/jason.png">
+		<img onclick="escolherPersonagem('Cj', 'imagens/cj.png', '#7ed37e')" class="avatar" src="imagens/cj.png">
+
+		<input type="text" id="nomeUsuario" placeholder="Seu nome" maxlength="10">
+		
+		<label class="voce">📸
+			<!--file (arquivos) acept (aceita) image/todas
+				hidden(escondido)
+				this (isto, este aqui) - tudo o que tem no input e enviar
+			 -->
+			<input type="file" accept="image/*" hidden onchange="lerFoto(this)">
+		</label>
+	</div>
+
+	<div class="imagensFundo">
+		<img class="fundo_botao" onclick="trocarFundo('imagens/background.jpg')" src="imagens/background.jpg">
+		<img class="fundo_botao" onclick="trocarFundo('imagens/background2.jpg')" src="imagens/background2.jpg">
+	</div>
+
+	<script src="https://js.puter.com/v2/"></script>
+	<script src="script.js"></script>
+
+</body>
+</html>
